@@ -9,4 +9,4 @@ wurst
 kaese
 tomaten
 gurkerl
-paprika
+salat
